@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "TA/DA Tracker",
+    "slug": "tada-agromonist",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2e7d32"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.agromonist.tada",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera is used to scan bill images",
+        "NSPhotoLibraryUsageDescription": "Photo library is used to select bill images",
+        "NSLocationWhenInUseUsageDescription": "Location is recorded to verify where a bill was scanned"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2e7d32"
+      },
+      "package": "com.agromonist.tada",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow TA/DA Tracker to access your camera to scan bills"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow TA/DA Tracker to access your photos to upload bills"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow TA/DA Tracker to record your location when scanning bills."
+        }
+      ]
+    ]
+  }
+}
